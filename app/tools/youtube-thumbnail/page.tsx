@@ -7,7 +7,7 @@ const tool = getToolBySlug("youtube-thumbnail")!;
 
 export const metadata = createPageMetadata({
   title: getToolSeoTitle(tool),
-  description: tool.shortDescription,
+  description: tool.metaDescription ?? tool.shortDescription,
   path: `/tools/${tool.slug}`,
   keywords: tool.keywords,
 });
@@ -19,7 +19,7 @@ export default function YoutubeThumbnailPage() {
       instructions={
         <section aria-labelledby="how-to-heading">
           <h2 id="how-to-heading" className="text-xl font-semibold">
-            How to use the YouTube Thumbnail Viewer
+            How to view YouTube video thumbnails online
           </h2>
           <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm text-muted-foreground">
             <li>Paste a YouTube video URL (or just its video ID).</li>

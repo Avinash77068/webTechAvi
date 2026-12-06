@@ -92,7 +92,7 @@ export const toolGuides: Record<string, ToolGuide> = {
   },
   "image-to-text": {
     about: [
-      "Optical character recognition (OCR) reads the text inside a picture so you can copy and edit it instead of retyping. The Image to Text tool detects the words in a photo or screenshot and gives you plain text you can copy or download.",
+      "An image-to-text converter uses optical character recognition (OCR) to read text inside a picture, so you can copy and edit it instead of retyping. This online OCR tool processes photos and screenshots and provides plain text you can edit, copy or download.",
       "Recognition runs in your browser, so documents such as receipts, notes and ID copies are not uploaded to a server.",
     ],
     useCases: [
@@ -177,7 +177,7 @@ export const toolGuides: Record<string, ToolGuide> = {
   },
   "split-pdf": {
     about: [
-      "Split PDF pulls pages out of a larger document. You can extract a page range or separate a document into smaller files, which is handy when you only need to share part of a long PDF.",
+      "A free online PDF splitter lets you select pages from a larger document and export just those pages. Choose one PDF or separate one-page PDF files in a ZIP when you only need to share part of a document.",
       "The file is processed locally in your browser, so private documents stay on your device.",
     ],
     useCases: [
@@ -279,7 +279,7 @@ export const toolGuides: Record<string, ToolGuide> = {
   },
   "docx-editor": {
     about: [
-      "The DOCX Editor lets you open a Word document, make changes and save it again without installing office software. It is handy for quick corrections when you are on a shared or borrowed computer.",
+      "This free online DOCX editor lets you open a Word document, make basic text and formatting changes, then download an updated DOCX without installing office software. It is useful for quick edits when you are on a shared or borrowed computer.",
       "The file is opened and edited in your browser and saved to your device, so it is not uploaded to a server.",
     ],
     useCases: [
@@ -296,7 +296,7 @@ export const toolGuides: Record<string, ToolGuide> = {
   },
   "word-to-pdf": {
     about: [
-      "A PDF looks the same on every device, which makes it the safest way to share a finished document. Word to PDF turns a DOCX file into a PDF you can send, print or upload.",
+      "An online Word to PDF converter turns a DOCX file into a PDF you can send, print or upload. This tool converts supported text and formatting in your browser; complex layouts and unsupported elements may not carry over.",
       "The conversion happens in your browser, so your document is not uploaded.",
     ],
     useCases: [
@@ -330,7 +330,7 @@ export const toolGuides: Record<string, ToolGuide> = {
   },
   "csv-editor": {
     about: [
-      "CSV files hold tabular data and open in spreadsheet apps, but sometimes you only need to fix a few cells. The CSV Editor shows your file as an editable table so you can change values, add or remove rows and columns, and export the result.",
+      "An online CSV editor displays a CSV file as an editable table, so you can change cell values, add or remove rows and columns, and download the result. You can also edit the starter table without opening a file.",
       "The file is processed in your browser, so datasets with private information are not uploaded.",
     ],
     useCases: [
@@ -381,7 +381,7 @@ export const toolGuides: Record<string, ToolGuide> = {
   },
   "audio-extractor": {
     about: [
-      "Audio Extractor pulls the soundtrack out of a video file and saves it as an audio file. It is a quick way to keep the audio from a lecture, interview, song or recording without the video.",
+      "Use this online audio extractor to take audio from an MP4 or WebM video and save it as MP3, M4A or WAV. Preview the extracted audio before downloading it without the video.",
       "Extraction is done in your browser, so your media stays on your device.",
     ],
     useCases: [
@@ -398,7 +398,7 @@ export const toolGuides: Record<string, ToolGuide> = {
   },
   "youtube-thumbnail": {
     about: [
-      "YouTube Thumbnail Downloader finds the thumbnail image for a video from its link and lets you save it in available sizes. It is useful for reference, mockups and understanding what works visually.",
+      "The YouTube thumbnail viewer finds the available thumbnail images for a video URL or ID. Open a result in a new tab to view it full-size or save it using your browser.",
       "Thumbnails are the property of their creators, so use downloaded images responsibly and respect copyright.",
     ],
     useCases: [

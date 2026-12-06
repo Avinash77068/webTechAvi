@@ -256,14 +256,18 @@ export const tools: ToolDefinition[] = [
     name: "Image to Text (OCR)",
     shortDescription: "Convert images to text online with on-device OCR.",
     description:
-      "Upload a photo or screenshot containing text and extract it using Tesseract.js, an open-source OCR engine that runs entirely in your browser. Supports English and Hindi.",
+      "Use this image-to-text converter to run OCR on JPEG, PNG, WebP or BMP files in your browser. Extract English or Hindi text, then edit, copy or download it.",
     category: "image",
     icon: ScanText,
     status: "available",
     acceptedFormats: ["JPEG", "PNG", "WebP", "BMP"],
     maxFileSizeMB: 20,
+    heading: "Image to Text Converter (OCR)",
+    metaDescription:
+      "Convert an image to text online with OCR. Upload a JPEG, PNG, WebP or BMP to extract English or Hindi text you can edit, copy or download.",
     keywords: [
       "image to text",
+      "image to text converter",
       "ocr online",
       "online ocr converter",
       "image ocr online",
@@ -291,8 +295,12 @@ export const tools: ToolDefinition[] = [
         answer:
           "The first time you run OCR, your browser downloads the selected language's model data. It's cached afterwards, so later runs on the same device are faster.",
       },
+      {
+        question: "Which image types can I convert to text?",
+        answer: "The image-to-text OCR tool accepts JPEG, PNG, WebP and BMP images up to 20 MB.",
+      },
     ],
-    relatedSlugs: ["image-to-pdf", "image-cropper"],
+    relatedSlugs: ["image-to-pdf", "image-cropper", "pdf-text-extractor"],
     popular: true,
   },
   {
@@ -444,14 +452,15 @@ export const tools: ToolDefinition[] = [
   {
     slug: "split-pdf",
     name: "Split PDF",
-    shortDescription: "Extract specific pages or page ranges from a PDF.",
-    description: "Select the pages you want from a PDF and export them as a new document, or as separate files.",
+    shortDescription: "Select specific PDF pages and export them as one file or separate files.",
+    description: "Select pages from PDF thumbnails and export them as one new PDF or separate one-page PDFs in a ZIP.",
     category: "pdf",
     icon: SplitSquareHorizontal,
     status: "available",
     acceptedFormats: ["PDF"],
     maxFileSizeMB: 50,
     keywords: [
+      "free online pdf splitter",
       "split pdf",
       "split pdf online",
       "split pdf online free",
@@ -469,16 +478,23 @@ export const tools: ToolDefinition[] = [
       "split pdf document",
       "extract pdf pages",
     ],
+    heading: "Free Online PDF Splitter",
+    metaDescription:
+      "Split a PDF online by selecting pages from thumbnails. Export your selection as one PDF or separate one-page PDF files in a ZIP, then download the result.",
     privacyNote: "Splitting runs locally using pdf-lib and PDF.js for page previews. Nothing is uploaded to a server.",
     faqs: [
       {
-        question: "Can I pick individual, non-consecutive pages?",
+        question: "Can this PDF page splitter extract non-consecutive pages?",
         answer: "Yes — click any page thumbnails to select them in any combination, not just a single continuous range.",
       },
       {
         question: "What's the difference between the two export modes?",
         answer:
           "\"One PDF\" combines every page you selected into a single new document in the order shown. \"Separate files\" exports each selected page as its own one-page PDF, downloaded together as a ZIP.",
+      },
+      {
+        question: "What is the PDF file size limit?",
+        answer: "You can select a PDF file up to 50 MB.",
       },
     ],
     relatedSlugs: ["merge-pdf", "organize-pdf"],
@@ -643,12 +659,15 @@ export const tools: ToolDefinition[] = [
     slug: "docx-editor",
     name: "DOCX Document Editor",
     shortDescription: "Edit Word (DOCX) documents online and download your work.",
-    description: "A rich-text editor with headings, bold, italic, lists and alignment. Export a real DOCX file.",
+    description: "Edit DOCX files online with headings, bold, italic, underline, lists and alignment, then download the updated DOCX. Complex formatting may not carry over.",
     category: "document",
     icon: FileText,
     status: "available",
     acceptedFormats: ["DOCX"],
     maxFileSizeMB: 20,
+    heading: "Free Online DOCX Editor",
+    metaDescription:
+      "Edit DOCX files online in your browser. Open a Word document or start with a blank editor, use basic formatting, then download the updated DOCX.",
     keywords: [
       "docx editor",
       "online docx editor",
@@ -676,6 +695,10 @@ export const tools: ToolDefinition[] = [
         answer:
           "Not always. The editor supports basic formatting only, so complex Word layouts may look different after export.",
       },
+      {
+        question: "Which file type can I edit with this DOCX editor?",
+        answer: "The editor accepts DOCX files up to 20 MB.",
+      },
     ],
     relatedSlugs: ["word-to-pdf", "txt-editor"],
   },
@@ -683,12 +706,15 @@ export const tools: ToolDefinition[] = [
     slug: "word-to-pdf",
     name: "Word to PDF",
     shortDescription: "Convert a Word DOCX document to PDF online.",
-    description: "Convert supported DOCX content into a PDF while preserving common formatting where feasible.",
+    description: "Convert a DOCX Word document to PDF in your browser. Common text formatting is supported, but images, tables, headers, footers and custom fonts are not preserved.",
     category: "document",
     icon: FileType,
     status: "available",
     acceptedFormats: ["DOCX"],
     maxFileSizeMB: 20,
+    heading: "Word to PDF Converter Online",
+    metaDescription:
+      "Convert a DOCX Word document to PDF online. Upload the file, create a PDF in your browser and download it. Complex layouts may not be preserved.",
     keywords: [
       "word to pdf",
       "word to pdf converter online",
@@ -714,6 +740,10 @@ export const tools: ToolDefinition[] = [
       {
         question: "Is my document uploaded?",
         answer: "No. The conversion runs entirely in your browser.",
+      },
+      {
+        question: "Which Word file format does this converter accept?",
+        answer: "The Word to PDF converter accepts DOCX files up to 20 MB.",
       },
     ],
     relatedSlugs: ["docx-editor", "merge-pdf"],
@@ -759,12 +789,15 @@ export const tools: ToolDefinition[] = [
     slug: "csv-editor",
     name: "CSV Viewer and Editor",
     shortDescription: "Edit CSV files online in a spreadsheet-style table.",
-    description: "Upload a CSV, edit it in a table, add or remove rows and columns, and export a correctly escaped CSV.",
+    description: "Upload a CSV or edit the starter table, update cells, add or remove rows and columns, then export an escaped CSV using comma, semicolon or tab delimiters.",
     category: "document",
     icon: Table,
     status: "available",
     acceptedFormats: ["CSV"],
     maxFileSizeMB: 20,
+    heading: "Online CSV Editor",
+    metaDescription:
+      "Edit CSV files online in a spreadsheet-style table. Change cells, add or remove rows and columns, adjust the delimiter, then download the updated CSV.",
     keywords: [
       "csv editor",
       "csv editor online",
@@ -780,7 +813,7 @@ export const tools: ToolDefinition[] = [
     privacyNote: "Parsing and editing run locally in your browser.",
     faqs: [
       {
-        question: "Which delimiters are supported?",
+        question: "Which delimiters does the online CSV editor support?",
         answer: "Comma, semicolon and tab. The delimiter is detected automatically when you open a file and you can change it before downloading.",
       },
       {
@@ -792,7 +825,7 @@ export const tools: ToolDefinition[] = [
         answer: "The editor supports files up to 5,000 rows so the table stays responsive.",
       },
     ],
-    relatedSlugs: ["txt-editor"],
+    relatedSlugs: ["txt-editor", "docx-editor"],
   },
 
   // ---------------- VIDEO & AUDIO ----------------
@@ -861,7 +894,7 @@ export const tools: ToolDefinition[] = [
     slug: "audio-extractor",
     name: "Audio Extractor",
     shortDescription: "Extract audio from a video and download it as MP3, M4A or WAV.",
-    description: "Extract the audio track from a local video file and download it in a supported format.",
+    description: "Extract audio from an MP4 or WebM video, choose MP3, M4A or WAV, preview the result and download the audio file.",
     category: "video-audio",
     icon: AudioLines,
     status: "available",
@@ -881,14 +914,18 @@ export const tools: ToolDefinition[] = [
       "audio extraction tool",
       "video to mp3",
     ],
-    heading: "Free Online Audio Extractor",
+    heading: "Extract Audio from Video Online",
     metaDescription:
-      "Extract audio from supported video files online with TechSutra's free audio extractor. Quickly extract sound from videos without installing software.",
+      "Extract audio from an MP4 or WebM video with this free online audio extractor. Choose MP3, M4A or WAV, preview the result and download it.",
     privacyNote: "Processing runs locally using ffmpeg.wasm.",
     faqs: [
       {
         question: "Which audio formats can I export?",
         answer: "MP3 and M4A (AAC) at 192 kbps, or lossless WAV, which is much larger.",
+      },
+      {
+        question: "Which video formats can I use with this audio extractor?",
+        answer: "You can extract audio from MP4 or WebM video files up to 300 MB.",
       },
       {
         question: "What if the video has no sound?",
@@ -912,6 +949,9 @@ export const tools: ToolDefinition[] = [
     status: "available",
     acceptedFormats: ["YouTube URL or video ID"],
     maxFileSizeMB: 0,
+    heading: "YouTube Thumbnail Viewer",
+    metaDescription:
+      "View available YouTube video thumbnail resolutions using a URL or ID. Open an image full-size or save it from your browser.",
     keywords: [
       "youtube thumbnail downloader",
       "youtube thumbnail downloader online",
@@ -923,9 +963,9 @@ export const tools: ToolDefinition[] = [
       "This tool only parses the URL you paste and links to thumbnail images already published by YouTube. No video is downloaded and nothing is uploaded.",
     faqs: [
       {
-        question: "Which URL formats are supported?",
+        question: "How do I use this YouTube thumbnail viewer?",
         answer:
-          "Standard watch URLs (youtube.com/watch?v=...), short youtu.be links, Shorts URLs, embed URLs, and a bare 11-character video ID are all supported.",
+          "Paste a standard watch URL (youtube.com/watch?v=...), short youtu.be link, Shorts URL, embed URL or 11-character video ID, then select View thumbnails.",
       },
       {
         question: "Why is the highest resolution thumbnail missing?",
@@ -975,11 +1015,11 @@ export function getRelatedTools(tool: ToolDefinition): ToolDefinition[] {
 }
 
 const seoTitles: Record<string, string> = {
-  "audio-extractor": "Free Audio Extractor Online – Extract Audio Easily",
+  "audio-extractor": "Extract Audio from Video Online Free",
   "docx-editor": "Free Online DOCX Editor – Edit Word Files",
   "image-resizer": "Resize Image Online Free – Pixels & Presets",
   "organize-pdf": "Rotate & Reorder PDF Pages Online Free",
-  "csv-editor": "Free Online CSV Editor & Viewer",
+  "csv-editor": "Online CSV Editor – Edit CSV Files Free",
   "image-converter": "Convert JPG, PNG & WebP Online Free",
   "image-cropper": "Crop Image Online Free – Custom & Preset Ratios",
   "pdf-to-images": "Convert PDF to JPG or PNG Online Free",
@@ -989,9 +1029,10 @@ const seoTitles: Record<string, string> = {
   "pdf-editor": "PDF Editor Online Free – Edit & Sign PDF",
   "txt-editor": "Free Online Text Editor – Edit TXT Files",
   "signature-maker": "Free Signature Maker – Transparent PNG",
-  "split-pdf": "Split PDF Document Online Free – Extract Pages",
+  "split-pdf": "Free Online PDF Splitter – Extract Pages",
   "word-to-pdf": "Word to PDF Converter Online Free",
-  "youtube-thumbnail": "YouTube Thumbnail Viewer & Downloader",
+  "youtube-thumbnail": "YouTube Thumbnail Viewer Online",
+  "image-to-text": "Image to Text Converter Online Free",
   "video-trimmer": "Trim Video Online Free in Your Browser",
 };
 
