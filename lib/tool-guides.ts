@@ -188,7 +188,7 @@ export const toolGuides: Record<string, ToolGuide> = {
     ],
     tips: [
       "Check the page numbers in your PDF viewer first, since printed page numbers can differ from PDF page numbers.",
-      "Use ranges such as 1-3, 7 to pick several parts at once.",
+      "Click thumbnails to pick any combination of pages, including ones that are not next to each other.",
       "Keep the original file in case you need the pages you removed.",
     ],
   },

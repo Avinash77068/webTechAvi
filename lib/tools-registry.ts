@@ -272,6 +272,8 @@ export const tools: ToolDefinition[] = [
       "online ocr converter",
       "image ocr online",
       "image to text ocr",
+      "convert image to text ocr",
+      "convert image to text free online",
       "jpg to ocr",
       "ocr converter",
       "extract text from image",
@@ -294,6 +296,11 @@ export const tools: ToolDefinition[] = [
         question: "Why is the first recognition slow?",
         answer:
           "The first time you run OCR, your browser downloads the selected language's model data. It's cached afterwards, so later runs on the same device are faster.",
+      },
+      {
+        question: "Can I convert an image to text for free online?",
+        answer:
+          "Yes. This image-to-text OCR converter is free and needs no sign-up. It reads English or Hindi text from JPEG, PNG, WebP or BMP images in your browser.",
       },
       {
         question: "Which image types can I convert to text?",
@@ -512,14 +519,19 @@ export const tools: ToolDefinition[] = [
       "split pdf document",
       "extract pdf pages",
     ],
-    heading: "Free Online PDF Splitter",
+    heading: "Free PDF Splitter – Split PDF Online",
     metaDescription:
-      "Split a PDF online by selecting pages from thumbnails. Export your selection as one PDF or separate one-page PDF files in a ZIP, then download the result.",
+      "Free PDF splitter: split a PDF online by selecting pages from thumbnails. Export them as one PDF or separate one-page PDFs in a ZIP. Runs in your browser.",
     privacyNote: "Splitting runs locally using pdf-lib and PDF.js for page previews. Nothing is uploaded to a server.",
     faqs: [
       {
         question: "Can this PDF page splitter extract non-consecutive pages?",
         answer: "Yes — click any page thumbnails to select them in any combination, not just a single continuous range.",
+      },
+      {
+        question: "How do I split a PDF into separate pages for free?",
+        answer:
+          "Upload your PDF, keep every page selected, choose \"Separate files (ZIP)\" and export. Each page is saved as its own one-page PDF. The splitter is free and needs no sign-up.",
       },
       {
         question: "What's the difference between the two export modes?",
@@ -701,9 +713,11 @@ export const tools: ToolDefinition[] = [
     maxFileSizeMB: 20,
     heading: "Free Online DOCX Editor",
     metaDescription:
-      "Edit DOCX files online in your browser. Open a Word document or start with a blank editor, use basic formatting, then download the updated DOCX.",
+      "Free online DOCX editor: edit DOCX files in your browser. Open a Word document or start blank, use basic formatting, then download the updated DOCX.",
     keywords: [
       "docx editor",
+      "docx editor online",
+      "edit docx online",
       "online docx editor",
       "free online docx editor",
       "docx online editor",
@@ -715,6 +729,11 @@ export const tools: ToolDefinition[] = [
     ],
     privacyNote: "Editing runs locally. Complex formatting, tables and headers may not round-trip perfectly.",
     faqs: [
+      {
+        question: "How do I edit a DOCX file online?",
+        answer:
+          "Upload your DOCX to this online DOCX editor, change the text with the toolbar (headings, bold, italic, underline, lists, alignment) and click Download DOCX. No Word installation is needed.",
+      },
       {
         question: "Can I edit an existing Word document?",
         answer:
@@ -792,7 +811,10 @@ export const tools: ToolDefinition[] = [
     status: "available",
     acceptedFormats: ["TXT"],
     maxFileSizeMB: 10,
+    metaDescription:
+      "Edit TXT files online: open or paste plain text, use find and replace, then copy or download it as a .txt file. Supports Hindi and other Unicode text.",
     keywords: [
+      "txt edit",
       "text editor online",
       "txt editor",
       "txt editor online",
@@ -804,6 +826,10 @@ export const tools: ToolDefinition[] = [
     ],
     privacyNote: "Everything happens locally in your browser.",
     faqs: [
+      {
+        question: "Is this a text file editor I can use online?",
+        answer: "Yes. It is a plain-text file editor that runs in your browser: open a TXT file or paste text, edit it, and download the result.",
+      },
       {
         question: "Does it support Hindi and other languages?",
         answer: "Yes. Files are read and saved as UTF-8, so Hindi and other Unicode text are preserved.",
@@ -846,6 +872,11 @@ export const tools: ToolDefinition[] = [
     ],
     privacyNote: "Parsing and editing run locally in your browser.",
     faqs: [
+      {
+        question: "How do I edit a CSV file online?",
+        answer:
+          "Open your CSV file in this online CSV editor, change cells in the table, add or remove rows and columns, then download the updated CSV. The first row is treated as the header.",
+      },
       {
         question: "Which delimiters does the online CSV editor support?",
         answer: "Comma, semicolon and tab. The delimiter is detected automatically when you open a file and you can change it before downloading.",
@@ -948,11 +979,16 @@ export const tools: ToolDefinition[] = [
       "audio extraction tool",
       "video to mp3",
     ],
-    heading: "Extract Audio from Video Online",
+    heading: "Audio Extractor – Extract Audio from Video Online",
     metaDescription:
-      "Extract audio from an MP4 or WebM video with this free online audio extractor. Choose MP3, M4A or WAV, preview the result and download it.",
+      "Free online audio extractor: extract audio from an MP4 or WebM video, choose MP3, M4A or WAV, preview the result and download it. Runs in your browser.",
     privacyNote: "Processing runs locally using ffmpeg.wasm.",
     faqs: [
+      {
+        question: "How do I get audio from a video online?",
+        answer:
+          "Upload an MP4 or WebM file to this online audio extractor, pick MP3, M4A or WAV, and click Extract audio. You can listen to the preview and then download the audio from the video as a separate file.",
+      },
       {
         question: "Which audio formats can I export?",
         answer: "MP3 and M4A (AAC) at 192 kbps, or lossless WAV, which is much larger.",
@@ -1049,7 +1085,7 @@ export function getRelatedTools(tool: ToolDefinition): ToolDefinition[] {
 }
 
 const seoTitles: Record<string, string> = {
-  "audio-extractor": "Extract Audio from Video Online Free",
+  "audio-extractor": "Audio Extractor – Extract Audio from Video Free",
   "docx-editor": "Free Online DOCX Editor – Edit Word Files",
   "image-resizer": "Resize Image Online Free – Pixels & Presets",
   "organize-pdf": "Rotate & Reorder PDF Pages Online Free",
@@ -1063,7 +1099,7 @@ const seoTitles: Record<string, string> = {
   "pdf-editor": "PDF Editor Online Free – Edit & Sign PDF",
   "txt-editor": "Free Online Text Editor – Edit TXT Files",
   "signature-maker": "Free Signature Maker – Transparent PNG",
-  "split-pdf": "Free Online PDF Splitter – Extract Pages",
+  "split-pdf": "PDF Splitter Free – Split PDF Pages Online",
   "word-to-pdf": "Word to PDF Converter Online Free",
   "youtube-thumbnail": "YouTube Thumbnail Viewer Online",
   "image-to-text": "Image to Text Converter Online Free",

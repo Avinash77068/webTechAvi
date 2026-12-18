@@ -19,7 +19,7 @@ export default function AudioExtractorPage() {
       instructions={
         <section aria-labelledby="how-to-heading">
           <h2 id="how-to-heading" className="text-xl font-semibold">
-            How to extract audio from a video
+            How to extract audio from a video with this audio extractor
           </h2>
           <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm text-muted-foreground">
             <li>Upload an MP4 or WebM video.</li>
